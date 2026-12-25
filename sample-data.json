@@ -1,0 +1,1832 @@
+[
+  {
+    "config": {
+      "rootDir": "/demo",
+      "version": "1.49.0"
+    },
+    "suites": [
+      {
+        "title": "tests/auth.spec.ts",
+        "file": "tests/auth.spec.ts",
+        "specs": [
+          {
+            "title": "login with valid credentials lands on dashboard",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1368,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "password reset email link opens reset form",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "flaky",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2508,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: page.goto: net::ERR_CONNECTION_RESET at https://staging.example.com/reset",
+                      "stack": "Error: page.goto: net::ERR_CONNECTION_RESET at https://staging.example.com/reset\n    at tests/auth.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 2006,
+                    "retry": 1,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "signup validation rejects a weak password",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 608,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/checkout.spec.ts",
+        "file": "tests/checkout.spec.ts",
+        "specs": [
+          {
+            "title": "checkout with card payment completes order",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 4704,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "coupon code applies a discount",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1860,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/search.spec.ts",
+        "file": "tests/search.spec.ts",
+        "specs": [
+          {
+            "title": "search filters narrow results by category",
+            "file": "tests/search.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 836,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/cart.spec.ts",
+        "file": "tests/cart.spec.ts",
+        "specs": [
+          {
+            "title": "add to cart updates the basket count",
+            "file": "tests/cart.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 7564,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/profile.spec.ts",
+        "file": "tests/profile.spec.ts",
+        "specs": [
+          {
+            "title": "profile avatar upload shows the new image",
+            "file": "tests/profile.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2600,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements",
+                      "stack": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements\n    at tests/profile.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2340,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements",
+                      "stack": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements\n    at tests/profile.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/admin.spec.ts",
+        "file": "tests/admin.spec.ts",
+        "specs": [
+          {
+            "title": "admin dashboard shows revenue total",
+            "file": "tests/admin.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2352,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2117,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/reports.spec.ts",
+        "file": "tests/reports.spec.ts",
+        "specs": [
+          {
+            "title": "legacy report export downloads a CSV",
+            "file": "tests/reports.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "skipped",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "skipped",
+                    "duration": 0,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/orders.spec.ts",
+        "file": "tests/orders.spec.ts",
+        "specs": [
+          {
+            "title": "order history pagination loads page two",
+            "file": "tests/orders.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 2900,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/settings.spec.ts",
+        "file": "tests/settings.spec.ts",
+        "specs": [
+          {
+            "title": "settings save persists notification choices",
+            "file": "tests/settings.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 9408,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "startTime": "2026-12-06T09:00:00.000Z",
+      "duration": 42000,
+      "expected": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
+  },
+  {
+    "config": {
+      "rootDir": "/demo",
+      "version": "1.49.0"
+    },
+    "suites": [
+      {
+        "title": "tests/auth.spec.ts",
+        "file": "tests/auth.spec.ts",
+        "specs": [
+          {
+            "title": "login with valid credentials lands on dashboard",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1800,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "password reset email link opens reset form",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 3300,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "signup validation rejects a weak password",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 800,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/checkout.spec.ts",
+        "file": "tests/checkout.spec.ts",
+        "specs": [
+          {
+            "title": "checkout with card payment completes order",
+            "file": "tests/checkout.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 3192,
+                    "retry": 0,
+                    "error": {
+                      "message": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Pay now' })",
+                      "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Pay now' })\n    at tests/checkout.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2873,
+                    "retry": 1,
+                    "error": {
+                      "message": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Pay now' })",
+                      "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Pay now' })\n    at tests/checkout.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "coupon code applies a discount",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1320,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/search.spec.ts",
+        "file": "tests/search.spec.ts",
+        "specs": [
+          {
+            "title": "search filters narrow results by category",
+            "file": "tests/search.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1064,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/cart.spec.ts",
+        "file": "tests/cart.spec.ts",
+        "specs": [
+          {
+            "title": "add to cart updates the basket count",
+            "file": "tests/cart.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 5368,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/profile.spec.ts",
+        "file": "tests/profile.spec.ts",
+        "specs": [
+          {
+            "title": "profile avatar upload shows the new image",
+            "file": "tests/profile.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 3224,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/admin.spec.ts",
+        "file": "tests/admin.spec.ts",
+        "specs": [
+          {
+            "title": "admin dashboard shows revenue total",
+            "file": "tests/admin.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 1596,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 1436,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/reports.spec.ts",
+        "file": "tests/reports.spec.ts",
+        "specs": [
+          {
+            "title": "legacy report export downloads a CSV",
+            "file": "tests/reports.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "skipped",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "skipped",
+                    "duration": 0,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/orders.spec.ts",
+        "file": "tests/orders.spec.ts",
+        "specs": [
+          {
+            "title": "order history pagination loads page two",
+            "file": "tests/orders.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 3596,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/settings.spec.ts",
+        "file": "tests/settings.spec.ts",
+        "specs": [
+          {
+            "title": "settings save persists notification choices",
+            "file": "tests/settings.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 6384,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "startTime": "2026-12-07T09:00:00.000Z",
+      "duration": 42000,
+      "expected": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
+  },
+  {
+    "config": {
+      "rootDir": "/demo",
+      "version": "1.49.0"
+    },
+    "suites": [
+      {
+        "title": "tests/auth.spec.ts",
+        "file": "tests/auth.spec.ts",
+        "specs": [
+          {
+            "title": "login with valid credentials lands on dashboard",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 2232,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "password reset email link opens reset form",
+            "file": "tests/auth.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 4092,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: page.goto: net::ERR_CONNECTION_RESET at https://staging.example.com/reset",
+                      "stack": "Error: page.goto: net::ERR_CONNECTION_RESET at https://staging.example.com/reset\n    at tests/auth.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 3683,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: page.goto: net::ERR_CONNECTION_RESET at https://staging.example.com/reset",
+                      "stack": "Error: page.goto: net::ERR_CONNECTION_RESET at https://staging.example.com/reset\n    at tests/auth.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "signup validation rejects a weak password",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 992,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/checkout.spec.ts",
+        "file": "tests/checkout.spec.ts",
+        "specs": [
+          {
+            "title": "checkout with card payment completes order",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 4200,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "coupon code applies a discount",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1680,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/search.spec.ts",
+        "file": "tests/search.spec.ts",
+        "specs": [
+          {
+            "title": "search filters narrow results by category",
+            "file": "tests/search.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 722,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/cart.spec.ts",
+        "file": "tests/cart.spec.ts",
+        "specs": [
+          {
+            "title": "add to cart updates the basket count",
+            "file": "tests/cart.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 6832,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/profile.spec.ts",
+        "file": "tests/profile.spec.ts",
+        "specs": [
+          {
+            "title": "profile avatar upload shows the new image",
+            "file": "tests/profile.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 2288,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/admin.spec.ts",
+        "file": "tests/admin.spec.ts",
+        "specs": [
+          {
+            "title": "admin dashboard shows revenue total",
+            "file": "tests/admin.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2100,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 1890,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/reports.spec.ts",
+        "file": "tests/reports.spec.ts",
+        "specs": [
+          {
+            "title": "legacy report export downloads a CSV",
+            "file": "tests/reports.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "skipped",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "skipped",
+                    "duration": 0,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/orders.spec.ts",
+        "file": "tests/orders.spec.ts",
+        "specs": [
+          {
+            "title": "order history pagination loads page two",
+            "file": "tests/orders.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2552,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: locator.click: Element is not stable: <button class=\"next-page\"> intercepts pointer events",
+                      "stack": "Error: locator.click: Element is not stable: <button class=\"next-page\"> intercepts pointer events\n    at tests/orders.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2297,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: locator.click: Element is not stable: <button class=\"next-page\"> intercepts pointer events",
+                      "stack": "Error: locator.click: Element is not stable: <button class=\"next-page\"> intercepts pointer events\n    at tests/orders.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/settings.spec.ts",
+        "file": "tests/settings.spec.ts",
+        "specs": [
+          {
+            "title": "settings save persists notification choices",
+            "file": "tests/settings.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 8400,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "startTime": "2026-12-08T09:00:00.000Z",
+      "duration": 42000,
+      "expected": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
+  },
+  {
+    "config": {
+      "rootDir": "/demo",
+      "version": "1.49.0"
+    },
+    "suites": [
+      {
+        "title": "tests/auth.spec.ts",
+        "file": "tests/auth.spec.ts",
+        "specs": [
+          {
+            "title": "login with valid credentials lands on dashboard",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1584,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "password reset email link opens reset form",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 2904,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "signup validation rejects a weak password",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 704,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/checkout.spec.ts",
+        "file": "tests/checkout.spec.ts",
+        "specs": [
+          {
+            "title": "checkout with card payment completes order",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "flaky",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 5208,
+                    "retry": 0,
+                    "error": {
+                      "message": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Pay now' })",
+                      "stack": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Pay now' })\n    at tests/checkout.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 4166,
+                    "retry": 1,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "coupon code applies a discount",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1140,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/search.spec.ts",
+        "file": "tests/search.spec.ts",
+        "specs": [
+          {
+            "title": "search filters narrow results by category",
+            "file": "tests/search.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 950,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/cart.spec.ts",
+        "file": "tests/cart.spec.ts",
+        "specs": [
+          {
+            "title": "add to cart updates the basket count",
+            "file": "tests/cart.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 4636,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/profile.spec.ts",
+        "file": "tests/profile.spec.ts",
+        "specs": [
+          {
+            "title": "profile avatar upload shows the new image",
+            "file": "tests/profile.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2912,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements",
+                      "stack": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements\n    at tests/profile.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2621,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements",
+                      "stack": "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements\n    at tests/profile.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/admin.spec.ts",
+        "file": "tests/admin.spec.ts",
+        "specs": [
+          {
+            "title": "admin dashboard shows revenue total",
+            "file": "tests/admin.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2604,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2344,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/reports.spec.ts",
+        "file": "tests/reports.spec.ts",
+        "specs": [
+          {
+            "title": "legacy report export downloads a CSV",
+            "file": "tests/reports.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "skipped",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "skipped",
+                    "duration": 0,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/orders.spec.ts",
+        "file": "tests/orders.spec.ts",
+        "specs": [
+          {
+            "title": "order history pagination loads page two",
+            "file": "tests/orders.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 3248,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/settings.spec.ts",
+        "file": "tests/settings.spec.ts",
+        "specs": [
+          {
+            "title": "settings save persists notification choices",
+            "file": "tests/settings.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 10416,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "startTime": "2026-12-09T09:00:00.000Z",
+      "duration": 42000,
+      "expected": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
+  },
+  {
+    "config": {
+      "rootDir": "/demo",
+      "version": "1.49.0"
+    },
+    "suites": [
+      {
+        "title": "tests/auth.spec.ts",
+        "file": "tests/auth.spec.ts",
+        "specs": [
+          {
+            "title": "login with valid credentials lands on dashboard",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 2016,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "password reset email link opens reset form",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 3696,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "signup validation rejects a weak password",
+            "file": "tests/auth.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 896,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/checkout.spec.ts",
+        "file": "tests/checkout.spec.ts",
+        "specs": [
+          {
+            "title": "checkout with card payment completes order",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 3696,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "coupon code applies a discount",
+            "file": "tests/checkout.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1500,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/search.spec.ts",
+        "file": "tests/search.spec.ts",
+        "specs": [
+          {
+            "title": "search filters narrow results by category",
+            "file": "tests/search.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1178,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/cart.spec.ts",
+        "file": "tests/cart.spec.ts",
+        "specs": [
+          {
+            "title": "add to cart updates the basket count",
+            "file": "tests/cart.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 6100,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/profile.spec.ts",
+        "file": "tests/profile.spec.ts",
+        "specs": [
+          {
+            "title": "profile avatar upload shows the new image",
+            "file": "tests/profile.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1976,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/admin.spec.ts",
+        "file": "tests/admin.spec.ts",
+        "specs": [
+          {
+            "title": "admin dashboard shows revenue total",
+            "file": "tests/admin.spec.ts",
+            "ok": false,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "unexpected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 1848,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 1663,
+                    "retry": 1,
+                    "error": {
+                      "message": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"",
+                      "stack": "Error: expect(locator).toHaveText(expected) failed\nExpected: \"$12,400\"\nReceived: \"$0\"\n    at tests/admin.spec.ts:42"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/reports.spec.ts",
+        "file": "tests/reports.spec.ts",
+        "specs": [
+          {
+            "title": "legacy report export downloads a CSV",
+            "file": "tests/reports.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "skipped",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "skipped",
+                    "duration": 0,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/orders.spec.ts",
+        "file": "tests/orders.spec.ts",
+        "specs": [
+          {
+            "title": "order history pagination loads page two",
+            "file": "tests/orders.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "flaky",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "failed",
+                    "duration": 2204,
+                    "retry": 0,
+                    "error": {
+                      "message": "Error: locator.click: Element is not stable: <button class=\"next-page\"> intercepts pointer events",
+                      "stack": "Error: locator.click: Element is not stable: <button class=\"next-page\"> intercepts pointer events\n    at tests/orders.spec.ts:42"
+                    }
+                  },
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 1763,
+                    "retry": 1,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "tests/settings.spec.ts",
+        "file": "tests/settings.spec.ts",
+        "specs": [
+          {
+            "title": "settings save persists notification choices",
+            "file": "tests/settings.spec.ts",
+            "ok": true,
+            "tests": [
+              {
+                "timeout": 30000,
+                "expectedStatus": "passed",
+                "projectName": "chromium",
+                "status": "expected",
+                "results": [
+                  {
+                    "workerIndex": 0,
+                    "status": "passed",
+                    "duration": 7392,
+                    "retry": 0,
+                    "errors": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "startTime": "2026-12-10T09:00:00.000Z",
+      "duration": 42000,
+      "expected": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "skipped": 0
+    }
+  }
+]

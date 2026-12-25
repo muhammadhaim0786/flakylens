@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlakyLens: find your flaky Playwright tests across runs</title>
+<meta name="description" content="Drop in Playwright JSON reports from several runs and get flaky tests ranked, likely causes, slowest tests and pass-rate trends. Runs 100% in your browser, no signup, no config change.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">100% in your browser · no signup · no config change</span>
+    <h1>FlakyLens</h1>
+    <p class="lede">One Playwright run tells you what failed. It never tells you what <strong>flakes</strong>. Drop in the JSON reports from your last few runs and FlakyLens ranks the flaky tests, names a likely cause for each, and separates real failures from noise.</p>
+  </header>
+
+  <section class="card">
+    <h2>Load Playwright JSON reports</h2>
+    <p class="muted">Files are parsed in this page only. Reports can contain internal URLs, so nothing is uploaded, stored on a server, or sent anywhere. Run history you keep stays in this browser's localStorage.</p>
+    <div class="drop" id="dropZone" role="button" tabindex="0" aria-label="Drop Playwright JSON report files here, or click to choose files">
+      <b>Drop one or more results.json files here</b><br>one file per run, or click to choose
+    </div>
+    <input type="file" id="fileInput" accept=".json,application/json" multiple hidden>
+    <textarea id="pasteBox" placeholder="Or paste one Playwright JSON report here, then press Analyze pasted report." aria-label="Paste a Playwright JSON report"></textarea>
+    <div class="btnrow">
+      <button class="primary" id="analyzePaste">Analyze pasted report</button>
+      <button id="demoBtn">Load demo data (5 runs)</button>
+      <button id="downloadSample">Download sample reports</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+    <p class="status" id="statusLine" role="status">No reports loaded yet. Try the demo to see the full report in ten seconds.</p>
+    <details class="howto">
+      <summary>How do I get a JSON report?</summary>
+      <p>Add the JSON reporter to <code>playwright.config.ts</code>, run your suite, and keep one file per run:</p>
+      <pre>reporter: [['json', { outputFile: 'results.json' }]]</pre>
+      <p>Load at least 3 runs for a flakiness score worth trusting. Five or more is better. Retries help: a test Playwright itself labels flaky is the strongest signal there is.</p>
+    </details>
+  </section>
+
+  <section class="card hidden" id="dashboardCard">
+    <h2>Suite health</h2>
+    <div class="cards" id="statCards"></div>
+    <h3>Pass rate per run</h3>
+    <div id="trendChart" class="trend"></div>
+    <div id="runStrip" class="runstrip"></div>
+  </section>
+
+  <section class="card hidden" id="tableCard">
+    <h2>Tests, worst first</h2>
+    <div class="filters">
+      <input type="search" id="searchBox" placeholder="Search by title or file" aria-label="Search tests">
+      <select id="classFilter" aria-label="Filter by classification">
+        <option value="">All classifications</option>
+        <option value="flaky">Flaky</option>
+        <option value="real-failure">Real failures</option>
+        <option value="stable">Stable</option>
+        <option value="skipped">Skipped</option>
+      </select>
+      <select id="causeFilter" aria-label="Filter by likely cause">
+        <option value="">All causes</option>
+      </select>
+    </div>
+    <div class="tablewrap">
+      <table id="testTable">
+        <thead><tr>
+          <th data-sort="score">Score</th>
+          <th data-sort="title">Test</th>
+          <th data-sort="passRate">Pass rate</th>
+          <th data-sort="classification">Class</th>
+          <th>Likely cause</th>
+          <th data-sort="p95Ms">p95</th>
+          <th>History</th>
+        </tr></thead>
+        <tbody id="testBody"></tbody>
+      </table>
+    </div>
+    <p class="muted">Click a row for its per-run timeline and error excerpts. Score formula is in the README, so every number here is checkable.</p>
+  </section>
+
+  <section class="card hidden" id="slowCard">
+    <h2>Slowest tests (p95)</h2>
+    <div id="slowList"></div>
+  </section>
+
+  <section class="card hidden" id="exportCard">
+    <h2>Share the triage</h2>
+    <label class="check"><input type="checkbox" id="includeStacks"> Include stack traces in the Markdown export (off by default, reports can carry internal paths)</label>
+    <div class="btnrow">
+      <button class="primary" id="copyMd">Copy Markdown report</button>
+      <button id="downloadMd">Download .md</button>
+      <button id="downloadJson">Download analysis JSON</button>
+    </div>
+    <p class="status" id="exportStatus" role="status"></p>
+  </section>
+
+  <footer>
+    <p>FlakyLens is open source under the MIT license, built by Muhammad Haim. Rule-based and offline: no LLM, no API key, no account. Causes are heuristics with a confidence label, never proof. Read the trace before you quarantine.</p>
+  </footer>
+</div>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
